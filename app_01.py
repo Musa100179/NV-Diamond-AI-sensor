@@ -7,9 +7,9 @@ from scipy.signal import find_peaks
 import pandas as pd
 
 st.set_page_config(page_title="NV Diamond Quantum Sensor", page_icon="💎", layout="wide")
-st.sidebar.markdown("### ☕ Support My Research")
-st.sidebar.markdown("**Easypaisa: 03354298408**")
-st.sidebar.caption("Your support keeps this free tool alive for Pakistani students.")
+#st.sidebar.markdown("### ☕ Support My Research")
+#st.sidebar.markdown("**Easypaisa: 03354298408**")
+#st.sidebar.caption("Your support keeps this free tool alive for Pakistani students.")
 st.sidebar.divider()
 st.markdown("""
 <style>
